@@ -24,7 +24,7 @@ pubs:
     authors: Kimberly Cornaggia, Xuelin Li, and Zihan Ye
     venue: Review of Financial Studies, Volume 37, Issue 9 (September 2024)
 
-  - title: Healthcare across Boundaries&#58; Urban-Rural Differences in the Financial and Healthcare Consequences of Telehealth Adoption
+  - title: Healthcare Across Boundaries&#58; Urban-Rural Differences in the Consequences of Telehealth Adoption
     pdf: https://www.dropbox.com/scl/fi/9ev80ycn5w7kfmi80rjx8/ZLB_ISR.pdf?rlkey=6l9wog9xsykzluase6wytl7lg&dl=0
     authors: Meizi Zhou, Xuelin Li, and Gordon Burtch
     venue: Information Systems Research, Vol. 35, No. 3 (September 2024)
@@ -50,7 +50,7 @@ pubs:
     authors: Yuchen Chen, Xuelin Li, Richard T. Thakor, and Colin Ward
     venue: Journal of Financial Economics, Volume 176 (February 2026)
 
-  - title: The Impact of Manipulated CDS Algorithm on Opioid Prescription Decision
+  - title: The Impact of Manipulated Clinical Decision Support Algorithm on Opioid Prescribing Decision
     pdf: https://www.dropbox.com/scl/fi/67kvsdlgsy7ic2ywc5s26/Li_Zhou_MS_2026.pdf?rlkey=rx8f3tl6l91ixvkvo15q0ubpa&dl=0
     authors: Xuelin Li and Meizi Zhou
     venue: Management Science, Forthcoming
